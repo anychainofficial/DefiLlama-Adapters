@@ -25,16 +25,16 @@ const magpie = [
   "bc1ppgxcpqq7vm5ckl3unryndeqheut8lanjtpng9jwxjdv6m53w9wuqx4fqy8",
 ];
 
-function getBTCExport(key) {
+function getBTCExport(key, opts = {}) {
   if (!module.exports[key]) throw new Error(`No export found for ${key}`);
   const value = module.exports[key];
 
-  if (Array.isArray(value)) return sumTokensExport({ owners: value });
+  if (Array.isArray(value)) return sumTokensExport({ ...opts, owners: value });
 
   if (typeof value === "function")
     return async (api) => {
       let owners = await value(api);
-      return sumTokensExport({ owners })(api);
+      return sumTokensExport({ ...opts, owners })(api);
     };
 
   throw new Error(`Unsupported BTC export type for ${key}`);
@@ -462,6 +462,7 @@ module.exports = {
     "bc1qhx6x3c3nhyh4d2fsujjcaatc27xslyg6zju8p5",
     "bc1qdg5fr2zq0w0r8l3hggm25uhdc7rjqs5r0az508",
     "bc1qqvh272ufc4mnpdhlruk09d24wq6fc72m683ey9",
+    "bc1qr0netg2yrfnsmrwkvag74jpcq4pwyjvh795avv",
   ],
   bitvenus: [
     //  '3FdoFGYYcD1EU7ekrt2x2u2mFrjmxouMJG',

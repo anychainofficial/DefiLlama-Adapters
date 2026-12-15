@@ -128,7 +128,9 @@ const configs = {
     bitcoin: "bingCex",
     arbitrum: {
       owners: [
-        "0xd3D3a295bE556Cf8cef2a7FF4cda23D22c4627E8"
+        "0xd3D3a295bE556Cf8cef2a7FF4cda23D22c4627E8",
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74"
       ]
     },
     bsc: {
@@ -145,7 +147,34 @@ const configs = {
         "0x909C1c195FC0a31758C7169B321B707C9F44886B",
         "0xF7b7775f6D31eC2d14984f1cA3e736F5FB896DA2",
         "0x74E7Fd0b532f88cf8cC50922F7a8f51e3F320Fa7",
-        "0xA1195F0d9B010F86633E1553F1286d74F80eF52B"
+        "0xA1195F0d9B010F86633E1553F1286d74F80eF52B",
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74",
+        "0x434742703055bd20f42142d9d70b0735a5eb1b14"
+      ]
+    },
+    polygon: {
+      owners: [
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74"
+      ]
+    },
+    optimism: {
+      owners: [
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74"
+      ]
+    },
+    base: {
+      owners: [
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74"
+      ]
+    },
+    avax: {
+      owners: [
+        "0x0b07f64ABc342B68AEc57c0936E4B6fD4452967E",
+        "0xc3dcd744db3f114f0edf03682b807b78a227bf74"
       ]
     },
     tron: {
@@ -422,7 +451,8 @@ const configs = {
         "0x76B0aB5067B3be922ef4698390Ca8bd5812A5080",
         "0x6Fe39F2831caF58529779EFDB73341Aa64df50Ab",
         "0x431CA183bD6c2fd4a160ac28363D1719f3F12779",
-        "0x044f8A217ed77f89f6Cf2081fB10338Ce44fEee9"
+        "0x044f8A217ed77f89f6Cf2081fB10338Ce44fEee9",
+        "0xbB4881046aF523231cd85Bf7f38A20F316EFf310"
       ]
     },
     ripple: {
@@ -2236,7 +2266,9 @@ const configs = {
         "3PUAxZ26mF8Ub1oQrc7TK7NvTe93KaNQZP",
         "bc1q068k89wp2dt3v7wrp8uyscd3llvz6tytz3ve8pd4e2f6z9a5kdjqtqe505",
         "37d9BCaP6kDqZEuRrF2Cp4etu62M4R5b9o",
-        "37xfkbus1PjR621UF1zQLodcFKfVnNLUaU"
+        "37xfkbus1PjR621UF1zQLodcFKfVnNLUaU",
+        "32d8mJBoCjDNTNGhewpdgFirF5gD8hKAhf",
+        "bc1qpw04l8zq083qm809ald8a2w52ntvcrwne85e4s88pwf2d3afgwns5t3ua8"
       ]
     },
     ethereum: {
